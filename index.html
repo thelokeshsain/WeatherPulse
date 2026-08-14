@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./src/assets/weather.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="WeatherPulse — A premium, modern weather dashboard with real-time forecasts, air quality, and beautiful weather visualizations." />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="WeatherPulse — Modern Weather Dashboard" />
+    <meta property="og:description" content="Real-time weather forecasts with beautiful, responsive design. Hourly & daily forecasts, air quality, and dynamic weather visuals." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <title>WeatherPulse — Modern Weather Dashboard</title>
+    <script>
+      // Prevent theme flash — apply saved theme before React renders
+      (function() {
+        try {
+          var theme = localStorage.getItem('weatherpulse-theme');
+          if (theme === 'light' || theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', theme);
+          } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch(e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
