@@ -32,7 +32,7 @@ export default function CurrentWeather({ data }) {
   };
 
   return (
-    <div className="glass-card-static p-6 sm:p-8 animate-slide-up">
+    <div className="glass-card-static p-4 sm:p-6 md:p-8 animate-slide-up">
       <div className="flex flex-col lg:flex-row items-center gap-6 lg:gap-10">
         {/* Left: Main Info */}
         <div className="flex-1 w-full text-center lg:text-left">
@@ -71,7 +71,7 @@ export default function CurrentWeather({ data }) {
           {/* Temperature */}
           <div className="mb-2">
             <span
-              className="text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight leading-none"
+              className="text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tight leading-none"
               style={{ fontFamily: 'var(--font-heading)', color: 'var(--color-text-primary)' }}
             >
               {Math.round(data.temp)}

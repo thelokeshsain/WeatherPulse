@@ -50,7 +50,7 @@
 
   /* Layout */
   --max-width: 1200px;
-  --header-height: 4.5rem;
+  --header-height: 3.5rem;
 
   /* Weather condition accent colors */
   --weather-clear: #f59e0b;
@@ -160,11 +160,16 @@
    Base Styles
    ======================================== */
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 html {
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -172,6 +177,7 @@ body {
   color: var(--color-text-primary);
   line-height: 1.6;
   min-height: 100vh;
+  overflow-x: hidden;
   transition: background-color var(--transition-slow), color var(--transition-slow);
 }
 
@@ -239,10 +245,16 @@ h1, h2, h3, h4, h5, h6 {
   background: var(--color-surface-2);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-3);
   transition: background var(--transition-base), 
               border-color var(--transition-base),
               transform var(--transition-fast);
+}
+
+@media (min-width: 640px) {
+  .metric-card {
+    padding: var(--space-4) var(--space-5);
+  }
 }
 
 .metric-card:hover {
@@ -486,6 +498,13 @@ input:focus-visible {
   .metrics-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: var(--space-4);
+  }
+}
+
+/* Responsive header height */
+@media (min-width: 640px) {
+  :root {
+    --header-height: 4rem;
   }
 }
 

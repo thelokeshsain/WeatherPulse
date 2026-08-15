@@ -21,7 +21,7 @@ export default function HourlyForecast() {
   const unitLabel = UNIT_LABELS[units];
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '60ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '60ms' }}>
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2 flex-wrap">
           <h3
@@ -83,7 +83,7 @@ export default function HourlyForecast() {
               style={{
                 background: isCurrent ? 'rgba(99, 102, 241, 0.12)' : 'var(--color-surface-1)',
                 border: isCurrent ? '1px solid var(--color-accent-primary)' : '1px solid var(--color-border)',
-                minWidth: '76px',
+                minWidth: '68px',
               }}
             >
               <span

@@ -18,7 +18,7 @@ export default function WindCard({ data }) {
   const gustSpeed = data.windGust ? convertWindSpeed(data.windGust, units) : null;
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '200ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '200ms' }}>
       <h3
         className="text-sm font-semibold uppercase tracking-wider flex items-center gap-2 mb-4"
         style={{ color: 'var(--color-text-tertiary)', fontFamily: 'var(--font-heading)' }}

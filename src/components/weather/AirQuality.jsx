@@ -20,7 +20,7 @@ export default function AirQuality({ data }) {
   ].filter(p => p.value != null);
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '240ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '240ms' }}>
       <h3
         className="text-sm font-semibold uppercase tracking-wider flex items-center gap-2 mb-4"
         style={{ color: 'var(--color-text-tertiary)', fontFamily: 'var(--font-heading)' }}
@@ -81,7 +81,7 @@ export default function AirQuality({ data }) {
 
       {/* Pollutants */}
       {pollutants.length > 0 && (
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
           {pollutants.map((p) => (
             <div
               key={p.label}

@@ -13,7 +13,7 @@ export default function SunriseSunset({ sunrise, sunset, dt, timezone }) {
   const sunPos = calculateSunPosition(dt, sunrise, sunset);
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '240ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '240ms' }}>
       <h3
         className="text-sm font-semibold uppercase tracking-wider mb-4"
         style={{ color: 'var(--color-text-tertiary)', fontFamily: 'var(--font-heading)' }}

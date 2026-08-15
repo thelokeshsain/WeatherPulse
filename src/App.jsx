@@ -72,7 +72,7 @@ function AppShell() {
 
       {/* Main Content */}
       <main
-        className="flex-1 relative z-10 mx-auto w-full px-4 sm:px-6 py-6"
+        className="flex-1 relative z-10 mx-auto w-full px-3 sm:px-6 py-4 sm:py-6"
         style={{ maxWidth: 'var(--max-width)' }}
       >
         {/* Favorites & Recent — shown above dashboard */}

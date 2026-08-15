@@ -34,7 +34,7 @@ export default function Header() {
         }}
       >
         <div
-          className="mx-auto flex items-center gap-3 px-4 sm:px-6"
+          className="mx-auto flex items-center gap-2 sm:gap-3 px-3 sm:px-6"
           style={{ maxWidth: 'var(--max-width)', height: 'var(--header-height)' }}
         >
           {/* Logo / Brand — Clickable to go home */}
@@ -60,8 +60,10 @@ export default function Header() {
           </div>
 
           {/* Controls */}
-          <div className="flex items-center gap-2 flex-shrink-0">
-            <UnitToggle compact />
+          <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+            <span className="hidden sm:inline-flex">
+              <UnitToggle compact />
+            </span>
             <ThemeToggle compact />
             <button
               onClick={() => setSettingsOpen(true)}

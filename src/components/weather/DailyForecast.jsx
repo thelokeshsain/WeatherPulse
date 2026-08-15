@@ -33,7 +33,7 @@ export default function DailyForecast() {
   };
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '120ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '120ms' }}>
       <div className="flex items-center justify-between mb-4">
         <h3
           className="text-sm font-semibold uppercase tracking-wider flex items-center gap-2"
@@ -68,7 +68,7 @@ export default function DailyForecast() {
             <button
               key={day.date}
               onClick={() => handleSelectDay(day.date)}
-              className="w-full flex items-center gap-3 py-2.5 px-3 rounded-xl transition-all text-left focus:outline-none cursor-pointer group"
+              className="w-full flex items-center gap-2 sm:gap-3 py-2 sm:py-2.5 px-2 sm:px-3 rounded-xl transition-all text-left focus:outline-none cursor-pointer group"
               style={{
                 background: isSelected ? 'rgba(99, 102, 241, 0.12)' : 'transparent',
                 border: isSelected ? '1px solid var(--color-accent-primary)' : '1px solid transparent',
@@ -80,7 +80,7 @@ export default function DailyForecast() {
             >
               {/* Day Name */}
               <span
-                className="text-sm font-medium w-20 sm:w-24 flex-shrink-0 truncate transition-colors"
+                className="text-xs sm:text-sm font-medium w-16 sm:w-24 flex-shrink-0 truncate transition-colors"
                 style={{
                   color: isSelected ? 'var(--color-accent-primary)' : 'var(--color-text-primary)',
                   fontWeight: isSelected ? 600 : 500,
@@ -100,7 +100,7 @@ export default function DailyForecast() {
 
               {/* Precipitation */}
               <span
-                className="text-xs w-10 flex-shrink-0 text-right font-medium"
+                className="text-xs w-8 sm:w-10 flex-shrink-0 text-right font-medium"
                 style={{ color: day.pop > 0 ? 'var(--weather-rain)' : 'transparent' }}
               >
                 {day.pop > 0 ? `${Math.round(day.pop * 100)}%` : ''}
@@ -108,7 +108,7 @@ export default function DailyForecast() {
 
               {/* Low temp */}
               <span
-                className="text-sm w-10 text-right flex-shrink-0"
+                className="text-xs sm:text-sm w-8 sm:w-10 text-right flex-shrink-0"
                 style={{ color: 'var(--color-text-tertiary)' }}
               >
                 {Math.round(day.tempMin)}°
@@ -129,7 +129,7 @@ export default function DailyForecast() {
 
               {/* High temp */}
               <span
-                className="text-sm font-semibold w-10 text-right flex-shrink-0"
+                className="text-xs sm:text-sm font-semibold w-8 sm:w-10 text-right flex-shrink-0"
                 style={{ color: isSelected ? 'var(--color-accent-primary)' : 'var(--color-text-primary)' }}
               >
                 {Math.round(day.tempMax)}°

@@ -35,7 +35,7 @@ export default function TemperatureChart() {
   if (!chartData.length) return null;
 
   return (
-    <div className="glass-card-static p-5 animate-slide-up" style={{ animationDelay: '180ms' }}>
+    <div className="glass-card-static p-4 sm:p-5 animate-slide-up" style={{ animationDelay: '180ms' }}>
       <div className="flex items-center justify-between mb-4">
         <h3
           className="text-sm font-semibold uppercase tracking-wider flex items-center gap-2"
