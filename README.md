@@ -1,59 +1,61 @@
-# ☀️ WeatherPulse — Modern Weather Dashboard
+# WeatherPulse — Weather Dashboard
 
-A responsive weather application that delivers real-time meteorological forecasts, multi-day predictions, interactive temperature trends, and audio-visual weather effects.
+A weather application that displays real-time weather forecasts, multi-day predictions, temperature trend charts, and atmospheric animations using the OpenWeatherMap API.
 
 🔗 **Live Demo:** [weather-pulse-lokeshsain.vercel.app](https://weather-pulse-lokeshsain.vercel.app)
 
 ---
 
-## ✨ Features
+## Features
 
-* **Real-Time Weather Data:** Search and retrieve live temperature, humidity, wind speed, pressure, and visibility metrics for cities worldwide.
-* **Interactive Data Visualizations:** Dynamic temperature trends and forecast comparisons rendered via Recharts.
-* **Rich Visual & Audio Feedback:** Lottie weather animations with ambient audio effects powered by Howler.js.
-* **Smooth UI Transitions:** Micro-interactions and fluid motion powered by Framer Motion.
-* **Responsive Layout:** Tailored for seamless desktop, tablet, and mobile viewing.
+* **Weather Lookups:** Retrieve temperature, humidity, wind speed, pressure, and visibility metrics by city name.
+* **Forecast Charts:** Temperature trend visualizer powered by Recharts.
+* **Animations & Audio:** Lottie weather animations with audio effects powered by Howler.js.
+* **UI Interactions:** Motion transitions powered by Framer Motion.
+* **Responsive Layout:** Compatible with desktop, tablet, and mobile viewports.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-* **Frontend Framework:** React 19 (JavaScript)
+* **Frontend:** React 19
 * **Build Tool:** Vite 6
 * **Styling:** Tailwind CSS v4
+* **Charts:** Recharts
 * **Animations:** Framer Motion, Lottie React
-* **Data Visualization:** Recharts
-* **Icons:** Lucide React
 * **Audio:** Howler.js
+* **Icons:** Lucide React
+* **API:** OpenWeatherMap API
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 WeatherPulse/
-├── public/              # Static assets & icons
+├── public/
 ├── src/
-│   ├── assets/          # Lottie animations & audio tracks
-│   ├── components/      # UI components (forecast cards, charts, search bar)
-│   ├── App.jsx          # Main application component
-│   ├── main.jsx         # Application entry point
-│   └── index.css        # Global Tailwind styles
+│   ├── assets/          # Audio tracks & Lottie JSON files
+│   ├── components/      # UI, layout, and forecast chart components
+│   ├── context/         # SettingsContext & WeatherContext
+│   ├── App.jsx          # Root application component
+│   ├── main.jsx         # Entry point
+│   └── index.css        # Tailwind CSS imports
 ├── eslint.config.js     # ESLint configuration
-├── vite.config.js       # Vite build configuration
-├── package.json         # Project metadata & dependencies
-└── .env.example         # Sample environment variables
+├── vite.config.js       # Vite configuration
+├── package.json
+└── .env.example
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-* **Node.js:** v18.0.0 or higher
-* **npm:** v9.0.0 or higher
-* **OpenWeatherMap API Key:** Free account at [openweathermap.org](https://openweathermap.org/)
+* Node.js (v18.0.0 or higher)
+* npm
+* OpenWeatherMap API key (free account at [openweathermap.org](https://openweathermap.org/api))
 
 ### Installation
 
@@ -71,10 +73,10 @@ WeatherPulse/
 3. **Configure environment variables:**
    Create a `.env` file in the root directory:
    ```env
-   VITE_WEATHER_API_KEY=your_openweathermap_api_key_here
+   VITE_OPENWEATHER_API_KEY=your_openweather_api_key_here
    ```
 
-4. **Start the local development server:**
+4. **Start local development server:**
    ```bash
    npm run dev
    ```
@@ -83,14 +85,3 @@ WeatherPulse/
    ```bash
    npm run build
    ```
-
-6. **Preview the production build:**
-   ```bash
-   npm run preview
-   ```
-
----
-
-## 📄 License
-
-This project is available for personal and educational use.
