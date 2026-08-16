@@ -11,10 +11,10 @@ export default function ThemeToggle({ compact = false }) {
   return (
     <button
       onClick={toggleTheme}
-      className="relative inline-flex items-center justify-center rounded-xl transition-all hover:scale-105 active:scale-95"
+      className="relative inline-flex items-center justify-center rounded-xl transition-all hover:scale-105 active:scale-95 flex-shrink-0"
       style={{
-        width: compact ? '36px' : '40px',
-        height: compact ? '36px' : '40px',
+        width: compact ? '34px' : '40px',
+        height: compact ? '34px' : '40px',
         background: 'var(--color-surface-2)',
         border: '1px solid var(--color-border)',
         color: 'var(--color-text-secondary)',

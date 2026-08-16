@@ -54,12 +54,12 @@ export default function Header() {
             </span>
           </button>
 
-          {/* Search — takes remaining space */}
-          <div className="flex-1 flex justify-center">
+          {/* Search — takes remaining space with min-w-0 so it doesn't push controls offscreen */}
+          <div className="flex-1 min-w-0 flex justify-center px-1">
             <SearchBar inputRef={searchInputRef} />
           </div>
 
-          {/* Controls */}
+          {/* Controls — always visible with flex-shrink-0 */}
           <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
             <span className="hidden sm:inline-flex">
               <UnitToggle compact />
@@ -67,10 +67,10 @@ export default function Header() {
             <ThemeToggle compact />
             <button
               onClick={() => setSettingsOpen(true)}
-              className="inline-flex items-center justify-center rounded-xl transition-all hover:scale-105 active:scale-95"
+              className="inline-flex items-center justify-center rounded-xl transition-all hover:scale-105 active:scale-95 flex-shrink-0"
               style={{
-                width: '36px',
-                height: '36px',
+                width: '34px',
+                height: '34px',
                 background: 'var(--color-surface-2)',
                 border: '1px solid var(--color-border)',
                 color: 'var(--color-text-secondary)',

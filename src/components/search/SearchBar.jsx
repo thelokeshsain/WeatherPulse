@@ -132,20 +132,20 @@ export default function SearchBar({ inputRef: externalRef }) {
   };
 
   return (
-    <div ref={containerRef} className="relative w-full max-w-lg">
+    <div ref={containerRef} className="relative w-full max-w-lg min-w-0">
       <div
-        className="flex items-center rounded-xl overflow-hidden transition-all"
+        className="flex items-center rounded-xl overflow-hidden transition-all min-w-0 w-full"
         style={{
           background: 'var(--color-bg-input)',
           border: '1px solid var(--color-border)',
-          height: '44px',
+          height: '36px',
         }}
       >
-        <div className="pl-3.5 flex items-center" style={{ color: 'var(--color-text-tertiary)' }}>
+        <div className="pl-2.5 sm:pl-3.5 flex items-center flex-shrink-0" style={{ color: 'var(--color-text-tertiary)' }}>
           {searchLoading ? (
-            <Loader2 size={18} className="animate-spin" />
+            <Loader2 size={16} className="animate-spin" />
           ) : (
-            <Search size={18} />
+            <Search size={16} />
           )}
         </div>
 
@@ -157,7 +157,7 @@ export default function SearchBar({ inputRef: externalRef }) {
           onFocus={() => suggestions.length > 0 && setShowSuggestions(true)}
           onKeyDown={handleKeyDown}
           placeholder="Search city..."
-          className="flex-1 bg-transparent px-3 h-full text-sm focus:outline-none"
+          className="flex-1 min-w-0 bg-transparent px-2 sm:px-3 h-full text-xs sm:text-sm focus:outline-none"
           style={{
             color: 'var(--color-text-primary)',
             fontFamily: 'var(--font-body)',
@@ -172,18 +172,18 @@ export default function SearchBar({ inputRef: externalRef }) {
         {query && (
           <button
             onClick={clearQuery}
-            className="px-2 flex items-center justify-center h-full transition-colors"
+            className="px-1.5 sm:px-2 flex items-center justify-center h-full transition-colors flex-shrink-0"
             style={{ color: 'var(--color-text-tertiary)', cursor: 'pointer', background: 'none', border: 'none' }}
             aria-label="Clear search"
           >
-            <X size={16} />
+            <X size={15} />
           </button>
         )}
 
         <button
           onClick={geo.requestLocation}
           disabled={geo.loading}
-          className="px-3 flex items-center justify-center h-full border-l transition-colors"
+          className="px-2.5 sm:px-3 flex items-center justify-center h-full border-l transition-colors flex-shrink-0"
           style={{
             color: 'var(--color-text-tertiary)',
             borderColor: 'var(--color-border)',
@@ -194,9 +194,9 @@ export default function SearchBar({ inputRef: externalRef }) {
           aria-label="Use my current location"
         >
           {geo.loading ? (
-            <Loader2 size={16} className="animate-spin" />
+            <Loader2 size={15} className="animate-spin" />
           ) : (
-            <MapPin size={16} />
+            <MapPin size={15} />
           )}
         </button>
       </div>
