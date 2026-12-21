@@ -15,14 +15,14 @@
     "howler": "^2.2.4",
     "lottie-react": "^2.4.1",
     "lucide-react": "^0.544.0",
-    "react": "^19.1.0",
+    "react": "^19.3.1",
     "react-dom": "^19.1.0",
     "recharts": "^3.10.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",
-    "@types/react": "^19.1.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.2",
     "@vitejs/plugin-react": "^4.4.1",
     "eslint": "^9.25.0",
