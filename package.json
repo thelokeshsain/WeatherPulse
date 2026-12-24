@@ -14,7 +14,7 @@
     "framer-motion": "^12.12.2",
     "howler": "^2.2.4",
     "lottie-react": "^2.4.1",
-    "lucide-react": "^0.544.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.1.0",
     "recharts": "^3.10.1",
